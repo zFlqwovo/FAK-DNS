@@ -5863,6 +5863,7 @@
 [/5dfp.com/]quic://dns.alidns.com
 [/5dfsd2.com/]quic://dns.alidns.com
 [/5dgz.com/]quic://dns.alidns.com
+[/5dinc.com/]quic://dns.alidns.com
 [/5ding.com/]quic://dns.alidns.com
 [/5dmail.net/]quic://dns.alidns.com
 [/5dplay.net/]quic://dns.alidns.com
@@ -9028,6 +9029,7 @@
 [/advance.ai/]quic://dns.alidns.com
 [/advanced-microsemi.com/]quic://dns.alidns.com
 [/advanced-pneumatics.com/]quic://dns.alidns.com
+[/advantagex.co/]quic://dns.alidns.com
 [/advertcn.com/]quic://dns.alidns.com
 [/adveteran.com/]quic://dns.alidns.com
 [/advich.com/]quic://dns.alidns.com
@@ -9175,6 +9177,7 @@
 [/agelocer.com/]quic://dns.alidns.com
 [/agenge.com/]quic://dns.alidns.com
 [/agenow.com/]quic://dns.alidns.com
+[/agentos-worker.net/]quic://dns.alidns.com
 [/agentscope.io/]quic://dns.alidns.com
 [/agentyun.com/]quic://dns.alidns.com
 [/agentzh.org/]quic://dns.alidns.com
@@ -11882,6 +11885,7 @@
 [/attop.com/]quic://dns.alidns.com
 [/attri.mobi/]quic://dns.alidns.com
 [/attribuly.com/]quic://dns.alidns.com
+[/attrifytech.com/]quic://dns.alidns.com
 [/atuoyi.com/]quic://dns.alidns.com
 [/atwbz.com/]quic://dns.alidns.com
 [/atyomi.com/]quic://dns.alidns.com
@@ -14302,6 +14306,7 @@
 [/bidianer.com/]quic://dns.alidns.com
 [/bidingxing.com/]quic://dns.alidns.com
 [/bidizhaobiao.com/]quic://dns.alidns.com
+[/bidmatrixdsp.com/]quic://dns.alidns.com
 [/bidns.net/]quic://dns.alidns.com
 [/bidtoolads.com/]quic://dns.alidns.com
 [/biduo.cc/]quic://dns.alidns.com
@@ -19405,6 +19410,7 @@
 [/chiefpharma.com/]quic://dns.alidns.com
 [/chieftin.org/]quic://dns.alidns.com
 [/chietom.com/]quic://dns.alidns.com
+[/chiffonmai.cloud/]quic://dns.alidns.com
 [/chihao.com/]quic://dns.alidns.com
 [/chihealbio.com/]quic://dns.alidns.com
 [/chiheba.com/]quic://dns.alidns.com
@@ -23065,6 +23071,7 @@
 [/comocloud.net/]quic://dns.alidns.com
 [/compal.com/]quic://dns.alidns.com
 [/companydns.com/]quic://dns.alidns.com
+[/compass-fit.jp/]quic://dns.alidns.com
 [/compassedu.hk/]quic://dns.alidns.com
 [/compevt.com/]quic://dns.alidns.com
 [/compgoo.com/]quic://dns.alidns.com
@@ -28998,6 +29005,7 @@
 [/dwywood.com/]quic://dns.alidns.com
 [/dwywooden.com/]quic://dns.alidns.com
 [/dwz.lc/]quic://dns.alidns.com
+[/dwz0.cc/]quic://dns.alidns.com
 [/dwzhs.com/]quic://dns.alidns.com
 [/dwzjd.com/]quic://dns.alidns.com
 [/dx-job.com/]quic://dns.alidns.com
@@ -30585,6 +30593,7 @@
 [/eoacme-dev.com/]quic://dns.alidns.com
 [/eoaluminium.com/]quic://dns.alidns.com
 [/eobuwieplonline.com/]quic://dns.alidns.com
+[/eodeliver.com/]quic://dns.alidns.com
 [/eoeandroid.com/]quic://dns.alidns.com
 [/eoemarket.com/]quic://dns.alidns.com
 [/eoemarket.net/]quic://dns.alidns.com
@@ -40449,6 +40458,7 @@
 [/hainanruiyuan.com/]quic://dns.alidns.com
 [/hainanwangdai.com/]quic://dns.alidns.com
 [/hainanyouxi.com/]quic://dns.alidns.com
+[/hainanyuanyu.com/]quic://dns.alidns.com
 [/hainanyuyue.com/]quic://dns.alidns.com
 [/hainanzuojia.com/]quic://dns.alidns.com
 [/hainawater.com/]quic://dns.alidns.com
@@ -41907,6 +41917,7 @@
 [/healthcareyun.com/]quic://dns.alidns.com
 [/healthcn.com/]quic://dns.alidns.com
 [/healthjd.com/]quic://dns.alidns.com
+[/healthlinkiot.com/]quic://dns.alidns.com
 [/healthr.com/]quic://dns.alidns.com
 [/healthybaike.com/]quic://dns.alidns.com
 [/healthych.com/]quic://dns.alidns.com
@@ -42459,6 +42470,7 @@
 [/heytapimage.com/]quic://dns.alidns.com
 [/heytapmobi.com/]quic://dns.alidns.com
 [/heytapugc.com/]quic://dns.alidns.com
+[/heytapvideomode.com/]quic://dns.alidns.com
 [/heytea.com/]quic://dns.alidns.com
 [/heythings-iot.com/]quic://dns.alidns.com
 [/heytime.com/]quic://dns.alidns.com
@@ -45319,6 +45331,7 @@
 [/huayun.com/]quic://dns.alidns.com
 [/huayunfl.com/]quic://dns.alidns.com
 [/huayuzj.com/]quic://dns.alidns.com
+[/huazan.com/]quic://dns.alidns.com
 [/huazhangautomation.com/]quic://dns.alidns.com
 [/huazhanggroup.com/]quic://dns.alidns.com
 [/huazhen-gs.com/]quic://dns.alidns.com
@@ -54581,6 +54594,7 @@
 [/kanshuhai.com/]quic://dns.alidns.com
 [/kanshushi.com/]quic://dns.alidns.com
 [/kansp.com/]quic://dns.alidns.com
+[/kantai8.com/]quic://dns.alidns.com
 [/kantao.net/]quic://dns.alidns.com
 [/kantianqi.net/]quic://dns.alidns.com
 [/kantsuu.com/]quic://dns.alidns.com
@@ -57455,6 +57469,7 @@
 [/leisu.com/]quic://dns.alidns.com
 [/leisu123.com/]quic://dns.alidns.com
 [/leisuapi.com/]quic://dns.alidns.com
+[/leisudata.com/]quic://dns.alidns.com
 [/leisurelypanda.com/]quic://dns.alidns.com
 [/leitaibio.com/]quic://dns.alidns.com
 [/leiting.com/]quic://dns.alidns.com
@@ -62428,6 +62443,8 @@
 [/micro-game-client.com/]quic://dns.alidns.com
 [/micro-x.net/]quic://dns.alidns.com
 [/microad-cn.com/]quic://dns.alidns.com
+[/microad.jp/]quic://dns.alidns.com
+[/microad.net/]quic://dns.alidns.com
 [/microaiav.com/]quic://dns.alidns.com
 [/microbeee.com/]quic://dns.alidns.com
 [/microbell.com/]quic://dns.alidns.com
@@ -62804,6 +62821,7 @@
 [/minipacs.com/]quic://dns.alidns.com
 [/miniprogramadmin.com/]quic://dns.alidns.com
 [/minirizhi.com/]quic://dns.alidns.com
+[/miniscloud.com/]quic://dns.alidns.com
 [/minisforum.com/]quic://dns.alidns.com
 [/minishops.co/]quic://dns.alidns.com
 [/miniso.com/]quic://dns.alidns.com
@@ -63651,6 +63669,7 @@
 [/moxuangenet.com/]quic://dns.alidns.com
 [/moyangmoyang.com/]quic://dns.alidns.com
 [/moyann.com/]quic://dns.alidns.com
+[/moyincloud.com/]quic://dns.alidns.com
 [/moyoyo.com/]quic://dns.alidns.com
 [/moypk.com/]quic://dns.alidns.com
 [/moyubuluo.com/]quic://dns.alidns.com
@@ -64804,6 +64823,7 @@
 [/nasimobi.com/]quic://dns.alidns.com
 [/nasinet.com/]quic://dns.alidns.com
 [/naslab.club/]quic://dns.alidns.com
+[/nassch.com/]quic://dns.alidns.com
 [/nastcorp.com/]quic://dns.alidns.com
 [/nasuiyile.com/]quic://dns.alidns.com
 [/nasyeo.com/]quic://dns.alidns.com
@@ -65615,6 +65635,7 @@
 [/nightcity.pub/]quic://dns.alidns.com
 [/nightmare.press/]quic://dns.alidns.com
 [/nihao.net/]quic://dns.alidns.com
+[/nihaocdn.com/]quic://dns.alidns.com
 [/nihaodd.com/]quic://dns.alidns.com
 [/nihaotv.net/]quic://dns.alidns.com
 [/nihaotw.com/]quic://dns.alidns.com
@@ -68400,6 +68421,7 @@
 [/packsky.com/]quic://dns.alidns.com
 [/packtom.com/]quic://dns.alidns.com
 [/packty.com/]quic://dns.alidns.com
+[/packyapi.com/]quic://dns.alidns.com
 [/pacmantwo.com/]quic://dns.alidns.com
 [/pacs-plus.com/]quic://dns.alidns.com
 [/pactera.com/]quic://dns.alidns.com
@@ -71599,6 +71621,7 @@
 [/qingyun.com/]quic://dns.alidns.com
 [/qingyuntrip.com/]quic://dns.alidns.com
 [/qingyunzu.com/]quic://dns.alidns.com
+[/qingyxr.com/]quic://dns.alidns.com
 [/qingzhanshi.com/]quic://dns.alidns.com
 [/qingzhicheng.com/]quic://dns.alidns.com
 [/qingzhiwenku.com/]quic://dns.alidns.com
@@ -74111,6 +74134,7 @@
 [/roadsignads.com/]quic://dns.alidns.com
 [/roadtoempress.com/]quic://dns.alidns.com
 [/roadwaygroup.com/]quic://dns.alidns.com
+[/roai.cloud/]quic://dns.alidns.com
 [/roai.shop/]quic://dns.alidns.com
 [/roaing.com/]quic://dns.alidns.com
 [/robam.com/]quic://dns.alidns.com
@@ -74440,6 +74464,7 @@
 [/rthpc.com/]quic://dns.alidns.com
 [/rtmap.com/]quic://dns.alidns.com
 [/rtmobi.cc/]quic://dns.alidns.com
+[/rtnsvc.com/]quic://dns.alidns.com
 [/rtprc.org/]quic://dns.alidns.com
 [/rtrrx.com/]quic://dns.alidns.com
 [/rtsaas.com/]quic://dns.alidns.com
@@ -77083,6 +77108,7 @@
 [/shanglushan.com/]quic://dns.alidns.com
 [/shanglv51.com/]quic://dns.alidns.com
 [/shangnaxue.net/]quic://dns.alidns.com
+[/shangou.com/]quic://dns.alidns.com
 [/shangpin.com/]quic://dns.alidns.com
 [/shangpinshou.com/]quic://dns.alidns.com
 [/shangpo.com/]quic://dns.alidns.com
@@ -84239,6 +84265,7 @@
 [/tebiefuza.cloud/]quic://dns.alidns.com
 [/tebiezhuan.com/]quic://dns.alidns.com
 [/teboncapital.com/]quic://dns.alidns.com
+[/tec-do.com/]quic://dns.alidns.com
 [/tec73.com/]quic://dns.alidns.com
 [/tecbbs.com/]quic://dns.alidns.com
 [/tecenet.com/]quic://dns.alidns.com
@@ -85117,6 +85144,7 @@
 [/tianheoil.com/]quic://dns.alidns.com
 [/tianhepiano.com/]quic://dns.alidns.com
 [/tianheplaza.com/]quic://dns.alidns.com
+[/tianheshiye.com/]quic://dns.alidns.com
 [/tianhetech.com/]quic://dns.alidns.com
 [/tianhongchina.com/]quic://dns.alidns.com
 [/tianhonglaser.com/]quic://dns.alidns.com
@@ -92372,6 +92400,7 @@
 [/wkdimg.com/]quic://dns.alidns.com
 [/wkdty.com/]quic://dns.alidns.com
 [/wkepu.com/]quic://dns.alidns.com
+[/wkfm.net/]quic://dns.alidns.com
 [/wkhub.com/]quic://dns.alidns.com
 [/wkimg.com/]quic://dns.alidns.com
 [/wklken.me/]quic://dns.alidns.com
@@ -94846,6 +94875,7 @@
 [/xianyang888.com/]quic://dns.alidns.com
 [/xianyongyong.com/]quic://dns.alidns.com
 [/xianyouhe.com/]quic://dns.alidns.com
+[/xianyu.com/]quic://dns.alidns.com
 [/xianyuange.com/]quic://dns.alidns.com
 [/xianyudanji.net/]quic://dns.alidns.com
 [/xianyugame.com/]quic://dns.alidns.com
@@ -95162,6 +95192,7 @@
 [/xiaopaotec.com/]quic://dns.alidns.com
 [/xiaopeiqing.com/]quic://dns.alidns.com
 [/xiaopeng.com/]quic://dns.alidns.com
+[/xiaopeng.link/]quic://dns.alidns.com
 [/xiaophy.com/]quic://dns.alidns.com
 [/xiaopi.com/]quic://dns.alidns.com
 [/xiaopinchuxing.com/]quic://dns.alidns.com
@@ -102140,6 +102171,7 @@
 [/yunmianqian.com/]quic://dns.alidns.com
 [/yunmoseo.com/]quic://dns.alidns.com
 [/yunmoxing.com/]quic://dns.alidns.com
+[/yunmu.plus/]quic://dns.alidns.com
 [/yunn-tech.com/]quic://dns.alidns.com
 [/yunna.me/]quic://dns.alidns.com
 [/yunnan.vip/]quic://dns.alidns.com
@@ -102611,6 +102643,7 @@
 [/yxtidc.com/]quic://dns.alidns.com
 [/yxtk.xyz/]quic://dns.alidns.com
 [/yxttzb.com/]quic://dns.alidns.com
+[/yxtv.online/]quic://dns.alidns.com
 [/yxtvg.com/]quic://dns.alidns.com
 [/yxuankeji.com/]quic://dns.alidns.com
 [/yxun.net/]quic://dns.alidns.com
@@ -106360,6 +106393,7 @@
 [/zmnh.com/]quic://dns.alidns.com
 [/zmnjtwx.com/]quic://dns.alidns.com
 [/zmnoa.com/]quic://dns.alidns.com
+[/zmoyun.com/]quic://dns.alidns.com
 [/zmpal.com/]quic://dns.alidns.com
 [/zmqdez.ru/]quic://dns.alidns.com
 [/zmqh.com/]quic://dns.alidns.com
